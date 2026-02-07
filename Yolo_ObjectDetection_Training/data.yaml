@@ -1,0 +1,8 @@
+# data.yaml
+path: dataset         # Root folder of your dataset
+train:C:\Users\prash\Downloads\Yolo_ObjectDetection_Training\Yolo_ObjectDetection_Training\dataset\train
+val: C:\Users\prash\Downloads\Yolo_ObjectDetection_Training\Yolo_ObjectDetection_Training\dataset\val
+test: C:\Users\prash\Downloads\Yolo_ObjectDetection_Training\Yolo_ObjectDetection_Training\dataset\train
+
+names:
+ 0: Dog # Class name for label 0
